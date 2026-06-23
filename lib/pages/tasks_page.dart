@@ -342,6 +342,8 @@ class _TasksPageState extends State<TasksPage> {
 
           // Error state
           if (snapshot.hasError) {
+
+            print("------Error message  ${snapshot.error.toString()}");
             return Center(
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,

@@ -8,8 +8,10 @@ class FirestoreService {
   // Collection reference
   static const String _tasksCollection = 'tasks';
 
-  CollectionReference<Map<String, dynamic>> get _tasksRef =>
-      _firestore.collection(_tasksCollection);
+  CollectionReference<Map<String, dynamic>> get _tasksRef {
+    print("${_tasksCollection}");
+    return _firestore.collection(_tasksCollection);
+  }
 
   // ==================== CREATE ====================
 
