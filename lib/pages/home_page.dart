@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart';
+import 'tasks_page.dart';
+import 'posts_page.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
@@ -163,6 +165,32 @@ class HomePage extends StatelessWidget {
                   icon: const Icon(Icons.email_outlined),
                   label: const Text('Verify Email'),
                 ),
+              const SizedBox(height: 16),
+
+              // Navigate to Tasks Page
+              FilledButton.icon(
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => const TasksPage()),
+                  );
+                },
+                icon: const Icon(Icons.task_alt),
+                label: const Text('Go to Tasks'),
+              ),
+              const SizedBox(height: 12),
+
+              // Navigate to Posts Page
+              FilledButton.icon(
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => const PostsPage()),
+                  );
+                },
+                icon: const Icon(Icons.article),
+                label: const Text('Go to Posts'),
+              ),
             ],
           ),
         ),
