@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import '../models/task_model.dart';
-import '../services/firestore_service.dart';
+import '../services/task_service.dart';
 
 class TasksPage extends StatefulWidget {
   const TasksPage({super.key});
