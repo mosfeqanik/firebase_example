@@ -11,7 +11,7 @@ class TasksPage extends StatefulWidget {
 }
 
 class _TasksPageState extends State<TasksPage> {
-  final FirestoreService _firestoreService = FirestoreService();
+  final TaskService _firestoreService = TaskService();
   final _titleController = TextEditingController();
   final _descriptionController = TextEditingController();
 

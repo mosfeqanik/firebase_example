@@ -2,7 +2,7 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import '../models/task_model.dart';
 
 /// Firestore service for CRUD operations on tasks collection
-class FirestoreService {
+class TaskService {
   final FirebaseFirestore _firestore = FirebaseFirestore.instance;
 
   // Collection reference
