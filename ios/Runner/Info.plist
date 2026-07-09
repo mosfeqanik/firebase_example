@@ -49,6 +49,16 @@
 	</dict>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
+	<!-- FCM: required to receive silent / data push notifications while
+	     the app is in the background or terminated. -->
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+	</array>
+	<!-- FCM: user-facing description shown by iOS in the permission
+	     prompt. The system appends the app name automatically. -->
+	<key>NSUserNotificationsUsageDescription</key>
+	<string>Send you notifications about new posts, comments, and updates.</string>
 	<key>UILaunchStoryboardName</key>
 	<string>LaunchScreen</string>
 	<key>UIMainStoryboardFile</key>

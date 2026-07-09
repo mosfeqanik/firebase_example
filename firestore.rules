@@ -19,5 +19,15 @@ service cloud.firestore {
       allow read: if resource.data.isPublished == true || isOwner(resource.data.authorId);
       allow update, delete: if isOwner(resource.data.authorId);
     }
+
+    // User profile + FCM token registration. Each user may only read
+    // or write their own profile and their own device tokens.
+    match /users/{userId} {
+      allow read, write: if isOwner(userId);
+
+      match /fcmTokens/{token} {
+        allow read, write: if isOwner(userId);
+      }
+    }
   }
 }
